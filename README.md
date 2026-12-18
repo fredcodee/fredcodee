@@ -14,7 +14,7 @@ I build software that scales, not only in traffic and codebase size, but in the 
 Claude Code is my main development environment, and I've shipped an AI feature to production.
 
 - **AI Affiliate Manager (MCP server).** Merchants run [Arkvon](https://devarkvon.it.com/ai-affiliate-manager), my affiliate-program SaaS, from Claude or ChatGPT. It has tools that answer questions and tools that make changes, OAuth 2.1 sign-in with PKCE and rotating refresh tokens, a per-workspace limit on actions and an audit log.
-- **AI image search.** For OnlySearch I built image search with face matching: upload a photo, find the closest creators. It uses self-hosted vision-language and face recognition models.
+- **AI image search.** For an internal Tool I built image search with face matching: upload a photo, find the closest creators. It uses self-hosted vision-language and face recognition models.
 - **Security with agents.** I orchestrate Claude Code agents to find and patch vulnerabilities on a live site with 100k+ daily visits. That closed critical remote code execution (RCE) flaws in Next.js and cut npm audit findings from 34 to 7.
 - **Context agents can trust.** Every Arkvon module has a doc, a short rule file with the reason behind every do and don't, and a row in an index that each repo's `CLAUDE.md` loads. Agents read a module's doc before changing it and update it in the same commit.
 - **Parallel sessions, one pull request each.** I run several Claude Code sessions at once, each in its own git worktree. Every session ends in a pull request that GitHub Actions checks (type-check, tests, lint, build), and nothing merges without my approval.
